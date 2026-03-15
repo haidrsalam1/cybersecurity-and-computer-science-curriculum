@@ -1148,49 +1148,6 @@ Security+  →   eJPT    →    CySA+    →      OSCP     →   OSWE / OSED
 
 ---
 
-### Machine Report Template
-
-Copy this for every machine you root:
-
-```
-## Machine: [Name]
-Platform: HackTheBox / TryHackMe / VulnHub
-OS: Linux / Windows
-Difficulty: Easy / Medium / Hard / Insane
-Date:
-
-### Reconnaissance
-Nmap command:
-Open ports:
-Services found:
-Interesting findings:
-
-### Initial Foothold
-Vulnerability identified:
-Exploit used:
-How I got shell:
-
-### Privilege Escalation
-Enumeration method:
-Vector found:
-How I escalated to root/Administrator:
-
-### Flags
-User: [hash]
-Root: [hash]
-
-### Tools Used
-
-
-### Key Takeaways
-1.
-2.
-3.
-
-### MITRE ATT&CK Mapping
-- [Technique]: T[ID]
-- [Technique]: T[ID]
-```
 
 ---
 
