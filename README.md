@@ -98,18 +98,18 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Skip chapters you already know — focus on File I/O, web scraping, and working with processes. Chapters directly useful for security scripting.
 
-- [ ] **Automate the Boring Stuff with Python** — Al Sweigart
+- **Automate the Boring Stuff with Python** — Al Sweigart
     - 🔗 https://automatetheboringstuff.com _(free online)_
     - Complete chapters 1–11 + all practice projects
 
 #### Intro to Computer Science
 
-- [ ] **Harvard CS50** — full course, all problem sets + final project
+-  **Harvard CS50** — full course, all problem sets + final project
     - 🔗 https://cs50.harvard.edu/x _(free on edX)_
 
 #### Git Version Control
 
-- [ ] **Learn Git Branching** — interactive tutorial, complete all levels
+- **Learn Git Branching** — interactive tutorial, complete all levels
     - 🔗 https://learngitbranching.js.org _(free)_
 
 ---
@@ -118,22 +118,22 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 #### Linux Mastery
 
-- [ ] **OverTheWire: Bandit** — ALL 34 levels _(do not look up solutions immediately — struggle first)_
+-  **OverTheWire: Bandit** — ALL 34 levels _(do not look up solutions immediately — struggle first)_
     - 🔗 https://overthewire.org/wargames/bandit
-- [ ] **The Linux Command Line** — William Shotts, chapters 1–10
+-  **The Linux Command Line** — William Shotts, chapters 1–10
     - 🔗 https://linuxcommand.org _(free online)_
 
 #### Lab Setup
 
-- [ ] Install **VirtualBox** — https://www.virtualbox.org
-- [ ] Install **Kali Linux** VM — https://www.kali.org/get-kali/#kali-virtual-machines
-- [ ] Install **Metasploitable 2** VM (vulnerable target) — https://sourceforge.net/projects/metasploitable
+- Install **VirtualBox** — https://www.virtualbox.org
+- Install **Kali Linux** VM — https://www.kali.org/get-kali/#kali-virtual-machines
+-  Install **Metasploitable 2** VM (vulnerable target) — https://sourceforge.net/projects/metasploitable
 
 #### TryHackMe — Pre-Security Path
 
-- [ ] Create account — https://tryhackme.com
-- [ ] Complete **Pre-Security** learning path (free tier)
-- [ ] Complete **Introduction to Cybersecurity** path
+-  Create account — https://tryhackme.com
+-  Complete **Pre-Security** learning path (free tier)
+- Complete **Introduction to Cybersecurity** path
 
 ---
 
@@ -141,12 +141,12 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > [!NOTE] Move to Phase 1 only when ALL of these are done:
 
-- [ ] OverTheWire Bandit — all 34 levels complete
-- [ ] CS50 — all problem sets submitted
-- [ ] Automate the Boring Stuff — chapters 1–11 done
-- [ ] TryHackMe Pre-Security path — 100% complete
-- [ ] Kali Linux VM running and usable
-- [ ] You can write a basic Python script from scratch without help
+-  OverTheWire Bandit — all 34 levels complete
+- CS50 — all problem sets submitted
+- Automate the Boring Stuff — chapters 1–11 done
+- TryHackMe Pre-Security path — 100% complete
+- Kali Linux VM running and usable
+- You can write a basic Python script from scratch without help
 
 ---
 
@@ -166,12 +166,12 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > SICP fundamentally changes how you think about programs. It teaches recursion, abstraction, and computation in a way no other book does. Essential for understanding interpreters — which you need for reverse engineering.
 
-- [ ] **Book:** Structure and Interpretation of Computer Programs
+- **Book:** Structure and Interpretation of Computer Programs
     - 🔗 https://sarabander.github.io/sicp _(free online)_
-- [ ] **Videos:** Brian Harvey's Berkeley CS 61A
+-  **Videos:** Brian Harvey's Berkeley CS 61A
     - 🔗 https://archive.org/details/ucberkeley-webcast-PL3E89002AA9B9879E
-- [ ] Complete **chapters 1, 2, 3** with all exercises
-- [ ] Extra practice — https://exercism.org
+-  Complete **chapters 1, 2, 3** with all exercises
+- Extra practice — https://exercism.org
 
 > [!NOTE] Alternative: If SICP feels too hard at first → **Composing Programs** https://composingprograms.com (same ideas, uses Python)
 
@@ -181,11 +181,11 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > This is THE most important CS book for security. Buffer overflows, memory layout, assembly, system calls — security exploits are built entirely on this knowledge.
 
-- [ ] **Book:** Computer Systems: A Programmer's Perspective (CS:APP)
+-  **Book:** Computer Systems: A Programmer's Perspective (CS:APP)
     - 🔗 http://csapp.cs.cmu.edu/3e/home.html
-- [ ] **Videos:** Berkeley CS 61C
+-  **Videos:** Berkeley CS 61C
     - 🔗 https://www.youtube.com/c/berkeleycalcs61c
-- [ ] Complete **chapters 1–6** _(Chapter 3 — Assembly and Chapter 6 — Memory are critical, take detailed notes)_
+- Complete **chapters 1–6** _(Chapter 3 — Assembly and Chapter 6 — Memory are critical, take detailed notes)_
 
 ---
 
@@ -193,11 +193,11 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > You cannot build security tools, write exploits, or solve hard problems without solid algorithm foundations.
 
-- [ ] **Book:** The Algorithm Design Manual — Steven Skiena
-- [ ] **Videos:** Steven Skiena's lectures
+-  **Book:** The Algorithm Design Manual — Steven Skiena
+-  **Videos:** Steven Skiena's lectures
     - 🔗 https://www.youtube.com/watch?v=A2bFN3MyNDA
-- [ ] **Practice:** 30+ problems on LeetCode — https://leetcode.com
-- [ ] **Practice:** Exercism challenges — https://exercism.org
+- **Practice:** 30+ problems on LeetCode — https://leetcode.com
+-  **Practice:** Exercism challenges — https://exercism.org
 
 ---
 
@@ -205,11 +205,11 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Cryptography, probability in threat modeling, graph theory for network analysis — this covers exactly the math that matters for CS and security.
 
-- [ ] **Book:** Mathematics for Computer Science — Lehman, Leighton, Meyer
+-  **Book:** Mathematics for Computer Science — Lehman, Leighton, Meyer
     - 🔗 https://courses.csail.mit.edu/6.042/spring18/mcs.pdf _(free PDF)_
-- [ ] **Videos:** Tom Leighton MIT 6.042J
+-  **Videos:** Tom Leighton MIT 6.042J
     - 🔗 https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010
-- [ ] Topics to cover: Logic, proofs, number theory, probability, graph theory
+- Topics to cover: Logic, proofs, number theory, probability, graph theory
 
 ---
 
@@ -217,9 +217,9 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Real university courses with free slides and assignments — use as supplementary reading. 🔗 https://github.com/faizann24/Cyber-Security-Courses-by-Different-Universities
 
-- [ ] University of Michigan — Introduction to Computer Security
-- [ ] CMU — Introduction to Computer Security
-- [ ] Stanford — Computer and Network Security
+-  University of Michigan — Introduction to Computer Security
+-  CMU — Introduction to Computer Security
+- Stanford — Computer and Network Security
 
 ---
 
@@ -229,12 +229,12 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Cryptography I is the best crypto course that exists, anywhere, for free. Every security professional must understand crypto deeply — not just "use HTTPS."
 
-- [ ] **Course:** Cryptography I — Stanford (Dan Boneh)
+- **Course:** Cryptography I — Stanford (Dan Boneh)
     - 🔗 https://www.coursera.org/learn/crypto _(audit free)_
     - Complete all 6 weeks + quizzes
-- [ ] **Supplement:** Practical Cryptography for Developers
+-  **Supplement:** Practical Cryptography for Developers
     - 🔗 https://cryptobook.nakov.com _(free online)_
-- [ ] **Practice:** CryptoHack — solve 20+ challenges
+-  **Practice:** CryptoHack — solve 20+ challenges
     - 🔗 https://cryptohack.org _(focus on: XOR, RSA basics, Hash functions)_
 
 ---
@@ -243,11 +243,11 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > You cannot hack or defend networks you don't understand at the packet level.
 
-- [ ] **Book:** Computer Networking: A Top-Down Approach — Kurose & Ross _(chapters 1–4 this phase)_
-- [ ] **Videos:** Stanford CS 144
+-  **Book:** Computer Networking: A Top-Down Approach — Kurose & Ross _(chapters 1–4 this phase)_
+-  **Videos:** Stanford CS 144
     - 🔗 https://www.youtube.com/playlist?list=PLoCMsyE1cvdWKsLVyf6cPwCLDIZnOj0NS
-- [ ] **TryHackMe rooms:** What is Networking · Intro to LAN · OSI Model · Packets & Frames · Extending Your Network
-- [ ] **Wireshark practice:** Capture your own traffic — identify TCP handshakes, DNS queries, HTTP requests
+-  **TryHackMe rooms:** What is Networking · Intro to LAN · OSI Model · Packets & Frames · Extending Your Network
+-  **Wireshark practice:** Capture your own traffic — identify TCP handshakes, DNS queries, HTTP requests
     - 🔗 https://www.wireshark.org
 
 ---
@@ -256,16 +256,16 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Messer's free course is a structured overview of ALL security domains. Use it as connective tissue between your other studies throughout this entire phase.
 
-- [ ] **Course:** Professor Messer's CompTIA Security+ SY0-701
+-  **Course:** Professor Messer's CompTIA Security+ SY0-701
     - 🔗 https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course _(entirely free)_
-    - [ ] Domain 1: Threats, Attacks & Vulnerabilities
-    - [ ] Domain 2: Architecture & Design
-    - [ ] Domain 3: Implementation
-    - [ ] Domain 4: Operations & Incident Response
-    - [ ] Domain 5: Governance, Risk & Compliance
-- [ ] **Course:** CS50 Cybersecurity — Harvard
+    -  Domain 1: Threats, Attacks & Vulnerabilities
+    - Domain 2: Architecture & Design
+    -  Domain 3: Implementation
+    - Domain 4: Operations & Incident Response
+    - Domain 5: Governance, Risk & Compliance
+-  **Course:** CS50 Cybersecurity — Harvard
     - 🔗 https://cs50.harvard.edu/cybersecurity _(free)_
-- [ ] **Read:** NIST Cybersecurity Framework overview
+-  **Read:** NIST Cybersecurity Framework overview
     - 🔗 https://www.nist.gov/cyberframework
 
 ---
@@ -274,7 +274,7 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > After Bandit (Linux), Natas teaches server-side web security at beginner level. Do ALL levels.
 
-- [ ] **Natas** — all levels
+-  **Natas** — all levels
     - 🔗 https://overthewire.org/wargames/natas
     - Write a note on what vulnerability each level demonstrates
 
@@ -284,10 +284,10 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Source: https://github.com/brootware/awesome-cyber-security-university
 
-- [ ] Welcome room
-- [ ] Intro to Researching
-- [ ] Linux Fundamentals 1, 2, 3
-- [ ] OpenVPN room
+-  Welcome room
+-  Intro to Researching
+- Linux Fundamentals 1, 2, 3
+-  OpenVPN room
 
 ---
 
@@ -295,16 +295,16 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > [!NOTE] Move to Phase 2 only when ALL of these are done:
 
-- [ ] SICP — chapters 1–3 complete with exercises
-- [ ] CS:APP — chapters 1–6 complete
-- [ ] Skiena Algorithms — done
-- [ ] MIT 6.042J Math for CS — done
-- [ ] Dan Boneh Cryptography I — full course complete
-- [ ] OverTheWire Natas — all levels done
-- [ ] TryHackMe Network Fundamentals rooms — complete
-- [ ] Professor Messer Security+ — fully watched
-- [ ] CryptoHack — 20+ challenges solved
-- [ ] 🏅 **Certification target:** CompTIA Security+
+-  SICP — chapters 1–3 complete with exercises
+-  CS:APP — chapters 1–6 complete
+- Skiena Algorithms — done
+- MIT 6.042J Math for CS — done
+-  Dan Boneh Cryptography I — full course complete
+-  OverTheWire Natas — all levels done
+-  TryHackMe Network Fundamentals rooms — complete
+-  Professor Messer Security+ — fully watched
+-  CryptoHack — 20+ challenges solved
+-  🏅 **Certification target:** CompTIA Security+
 
 ---
 
@@ -322,22 +322,22 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > OSTEP is the best OS textbook ever written. Understanding processes, memory, file systems, and concurrency is CRITICAL for security — exploits, privilege escalation, and malware all live here.
 
-- [ ] **Book:** Operating Systems: Three Easy Pieces
+-  **Book:** Operating Systems: Three Easy Pieces
     - 🔗 https://ostep.org _(free online)_
-- [ ] **Videos:** Berkeley CS 162
+-  **Videos:** Berkeley CS 162
     - 🔗 https://www.youtube.com/playlist?list=PLF7yD9-RUG2xCM0M4DfxNE9nK1GdnUzXs
-- [ ] Part I — Virtualization (Processes, Memory)
-- [ ] Part II — Concurrency (Threads, Locks)
-- [ ] Part III — Persistence (File Systems, I/O)
-- [ ] Complete all homework simulators _(provided free on OSTEP site)_
+-  Part I — Virtualization (Processes, Memory)
+-  Part II — Concurrency (Threads, Locks)
+-  Part III — Persistence (File Systems, I/O)
+-  Complete all homework simulators _(provided free on OSTEP site)_
 
 ---
 
 #### 2. Computer Networking — Full Pass
 
-- [ ] **Book:** Computer Networking: A Top-Down Approach — finish remaining chapters 5–8
-- [ ] **Book:** TCP/IP Illustrated Volume 1 — W. Richard Stevens _(the deep technical bible of networking)_
-- [ ] **Lab:** Two VMs — analyze all traffic between them with Wireshark
+-  **Book:** Computer Networking: A Top-Down Approach — finish remaining chapters 5–8
+-  **Book:** TCP/IP Illustrated Volume 1 — W. Richard Stevens _(the deep technical bible of networking)_
+-  **Lab:** Two VMs — analyze all traffic between them with Wireshark
 
 ---
 
@@ -345,11 +345,11 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > SQL injection is one of the most common attack vectors. You can't exploit what you don't understand internally.
 
-- [ ] **Book:** Readings in Database Systems — "The Red Book"
+-  **Book:** Readings in Database Systems — "The Red Book"
     - 🔗 http://www.redbook.io _(free online)_
-- [ ] **Videos:** Berkeley CS 186 — Joe Hellerstein
+-  **Videos:** Berkeley CS 186 — Joe Hellerstein
     - 🔗 https://www.youtube.com/user/CS186Berkeley
-- [ ] **Practice SQL:** SQLZoo — https://sqlzoo.net
+-  **Practice SQL:** SQLZoo — https://sqlzoo.net
 
 ---
 
@@ -357,9 +357,9 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Foundational for cryptography and security tool development.
 
-- [ ] **Course:** MIT 18.06 — Gilbert Strang
+-  **Course:** MIT 18.06 — Gilbert Strang
     - 🔗 https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010
-- [ ] **Alternative (visual):** Essence of Linear Algebra — 3Blue1Brown
+-  **Alternative (visual):** Essence of Linear Algebra — 3Blue1Brown
     - 🔗 https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab _(free)_
 
 ---
@@ -368,7 +368,7 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Build a full computer from logic gates to a running program. Nothing builds a stronger mental model of how hardware becomes software — critical background for exploit development.
 
-- [ ] **Course:** Nand to Tetris Part I + II
+-  **Course:** Nand to Tetris Part I + II
     - 🔗 https://www.nand2tetris.org _(free)_
     - Complete all 12 projects
 
@@ -382,34 +382,34 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 **Apprentice Track:**
 
-- [ ] SQL Injection — all labs
-- [ ] Authentication — all labs
-- [ ] Directory Traversal — all labs
-- [ ] OS Command Injection — all labs
-- [ ] Business Logic Vulnerabilities — all labs
-- [ ] Information Disclosure — all labs
-- [ ] Access Control — all labs
-- [ ] File Upload Vulnerabilities — all labs
-- [ ] SSRF — all labs
-- [ ] XXE Injection — all labs
+-  SQL Injection — all labs
+-  Authentication — all labs
+-  Directory Traversal — all labs
+-  OS Command Injection — all labs
+-  Business Logic Vulnerabilities — all labs
+-  Information Disclosure — all labs
+-  Access Control — all labs
+-  File Upload Vulnerabilities — all labs
+-  SSRF — all labs
+-  XXE Injection — all labs
 
 **Practitioner Track:**
 
-- [ ] Cross-Site Scripting (XSS) — all labs
-- [ ] CSRF — all labs
-- [ ] Clickjacking — all labs
-- [ ] DOM-Based Vulnerabilities — all labs
-- [ ] CORS — all labs
-- [ ] Insecure Deserialization — all labs
-- [ ] Server-Side Template Injection — all labs
-- [ ] Web Cache Poisoning — all labs
-- [ ] HTTP Request Smuggling — all labs
-- [ ] OAuth 2.0 Authentication — all labs
-- [ ] JWT Attacks — all labs
+-  Cross-Site Scripting (XSS) — all labs
+-  CSRF — all labs
+-  Clickjacking — all labs
+-  DOM-Based Vulnerabilities — all labs
+-  CORS — all labs
+-  Insecure Deserialization — all labs
+-  Server-Side Template Injection — all labs
+-  Web Cache Poisoning — all labs
+-  HTTP Request Smuggling — all labs
+-  OAuth 2.0 Authentication — all labs
+-  JWT Attacks — all labs
 
 **Book supplement:**
 
-- [ ] The Web Application Hacker's Handbook — Stuttard & Pinto
+-  The Web Application Hacker's Handbook — Stuttard & Pinto
 
 ---
 
@@ -419,19 +419,19 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 **Level 1 — Intro (TryHackMe)**
 
-- [ ] OpenVPN · Welcome · Intro to Researching · Linux Fundamentals 1/2/3
+-  OpenVPN · Welcome · Intro to Researching · Linux Fundamentals 1/2/3
 
 **Level 2 — Tooling (TryHackMe)**
 
-- [ ] Red Team Fundamentals · Red Team Recon · Nmap Tutorials
+-  Red Team Fundamentals · Red Team Recon · Nmap Tutorials
 
 **Level 3 — Crypto & Hashes (TryHackMe + CTF)**
 
-- [ ] Crack the Hash · Agent Sudo · The Cod Caper · Bounty Hacker · Intro to CryptoHack
+-  Crack the Hash · Agent Sudo · The Cod Caper · Bounty Hacker · Intro to CryptoHack
 
 **Level 4 — Web (TryHackMe)**
 
-- [ ] Vulnversity · OWASP Top 10 · Blue (Windows machine) · Simple CTF
+-  Vulnversity · OWASP Top 10 · Blue (Windows machine) · Simple CTF
 
 ---
 
@@ -439,11 +439,11 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 **Level 1 — Tools (TryHackMe)**
 
-- [ ] Windows Fundamentals · Nessus · Mitre · IntroSIEM · Yara · OpenVAS · Intro to Honeypots
+-  Windows Fundamentals · Nessus · Mitre · IntroSIEM · Yara · OpenVAS · Intro to Honeypots
 
 **Level 2 — Security Operations and Incident Response (TryHackMe)**
 
-- [ ] Intro to Digital Forensics · Investigating Windows · Juicy Details · Carnage · Squid Game CTF
+-  Intro to Digital Forensics · Investigating Windows · Juicy Details · Carnage · Squid Game CTF
 
 ---
 
@@ -451,25 +451,25 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Security tools are built with Python. You need to write your own tools, not just use other people's.
 
-- [ ] **Book:** Black Hat Python — Justin Seitz
-- [ ] Build all projects from the book:
-    - [ ] TCP client / server
-    - [ ] Netcat replacement
-    - [ ] Port scanner
-    - [ ] Packet sniffer (raw sockets)
-    - [ ] ARP poisoning tool
-    - [ ] Basic keylogger
-    - [ ] Shellcode execution
+-  **Book:** Black Hat Python — Justin Seitz
+-  Build all projects from the book:
+    -  TCP client / server
+    -  Netcat replacement
+    -  Port scanner
+    -  Packet sniffer (raw sockets)
+    -  ARP poisoning tool
+    -  Basic keylogger
+    -  Shellcode execution
 
 ---
 
 #### 5. Vulnerability Scanning Lab
 
-- [ ] Set up Metasploitable 2 VM — https://sourceforge.net/projects/metasploitable
-- [ ] Run OpenVAS scan — document ALL findings — https://www.openvas.org
-- [ ] Run Nessus Essentials scan — https://www.tenable.com/products/nessus/nessus-essentials
-- [ ] Write a full vulnerability report (treat it like a real client)
-- [ ] **HackTheBox:** Complete all Starting Point machines — https://www.hackthebox.com/starting-point
+-  Set up Metasploitable 2 VM — https://sourceforge.net/projects/metasploitable
+-  Run OpenVAS scan — document ALL findings — https://www.openvas.org
+-  Run Nessus Essentials scan — https://www.tenable.com/products/nessus/nessus-essentials
+-  Write a full vulnerability report (treat it like a real client)
+-  **HackTheBox:** Complete all Starting Point machines — https://www.hackthebox.com/starting-point
 
 ---
 
@@ -477,15 +477,15 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > [!NOTE] Move to Phase 3 only when ALL of these are done:
 
-- [ ] OSTEP — full book complete
-- [ ] Kurose Networking — full book complete
-- [ ] Red Book Databases — done
-- [ ] PortSwigger — entire apprentice + practitioner track done
-- [ ] Brootware Red Team Levels 1–4 — complete
-- [ ] Brootware Blue Team Levels 1–2 — complete
-- [ ] Black Hat Python — all projects built
-- [ ] 5+ HackTheBox Starting Point machines completed
-- [ ] 🏅 **Certification target:** eJPT
+-  OSTEP — full book complete
+-  Kurose Networking — full book complete
+-  Red Book Databases — done
+- PortSwigger — entire apprentice + practitioner track done
+-  Brootware Red Team Levels 1–4 — complete
+-  Brootware Blue Team Levels 1–2 — complete
+-  Black Hat Python — all projects built
+-  5+ HackTheBox Starting Point machines completed
+-  🏅 **Certification target:** eJPT
 
 ---
 
@@ -503,10 +503,10 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Understanding compilers is foundational for exploit development, shellcode, reverse engineering, and finding language-level vulnerabilities.
 
-- [ ] **Book:** Crafting Interpreters — Robert Nystrom
+-  **Book:** Crafting Interpreters — Robert Nystrom
     - 🔗 https://craftinginterpreters.com _(free online)_
     - Build BOTH the tree-walk interpreter (Java) AND the bytecode VM (C)
-- [ ] **Videos:** Alex Aiken's Compilers course
+-  **Videos:** Alex Aiken's Compilers course
     - 🔗 https://www.edx.org/course/compilers
 
 ---
@@ -515,8 +515,8 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Modern infrastructure IS distributed systems. Cloud attacks, microservice vulnerabilities, DDoS — you need to understand the architecture to attack or defend it.
 
-- [ ] **Book:** Designing Data-Intensive Applications — Martin Kleppmann _(buy this — best book in the category)_
-- [ ] **Videos:** MIT 6.824 Distributed Systems
+- **Book:** Designing Data-Intensive Applications — Martin Kleppmann _(buy this — best book in the category)_
+-  **Videos:** MIT 6.824 Distributed Systems
     - 🔗 https://pdos.csail.mit.edu/6.824/schedule.html _(free)_
     - 🔗 https://www.youtube.com/playlist?list=PLrw6a1wE39_tb2fErI4-WkMbsvGQk9_UB _(YouTube)_
 
@@ -524,10 +524,10 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 #### 3. OSSU Advanced Additions
 
-- [ ] **Software Debugging** — Udacity _(directly useful for exploit dev and malware analysis)_
+-  **Software Debugging** — Udacity _(directly useful for exploit dev and malware analysis)_
     - 🔗 https://www.udacity.com/course/software-debugging--cs259 _(free)_
-- [ ] **Theory of Computation** — Sipser's Introduction to the Theory of Computation
-- [ ] **Advanced Architecture** — Georgia Tech on Udacity
+-  **Theory of Computation** — Sipser's Introduction to the Theory of Computation
+-  **Advanced Architecture** — Georgia Tech on Udacity
     - 🔗 https://www.udacity.com/course/gt-refresher-advanced-os--ud098
 
 ---
@@ -536,13 +536,13 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > The bridge between your CS knowledge and security expertise. MIT's graduate security course using all the CS you've built.
 
-- [ ] **Course:** MIT 6.858 Computer Systems Security _(all lectures, notes, and labs free)_
+-  **Course:** MIT 6.858 Computer Systems Security _(all lectures, notes, and labs free)_
     - 🔗 https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014
-    - [ ] Lab 1 — Buffer overflows and stack exploitation
-    - [ ] Lab 2 — Privilege separation
-    - [ ] Lab 3 — Web application security
-    - [ ] Lab 4 — Browser security
-    - [ ] Lab 5 — Network security
+    -  Lab 1 — Buffer overflows and stack exploitation
+    -  Lab 2 — Privilege separation
+    -  Lab 3 — Web application security
+    -  Lab 4 — Browser security
+    -  Lab 5 — Network security
 
 ---
 
@@ -550,10 +550,10 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 #### 1. Penetration Testing Methodology
 
-- [ ] **Course:** TCM Security — Practical Ethical Hacking (~$30)
+-  **Course:** TCM Security — Practical Ethical Hacking (~$30)
     - 🔗 https://academy.tcm-sec.com/p/practical-ethical-hacking-the-complete-course
-- [ ] **Book:** Penetration Testing: A Hands-On Introduction — Georgia Weidman
-- [ ] **Book:** The Hacker Playbook 3 — Peter Kim
+- **Book:** Penetration Testing: A Hands-On Introduction — Georgia Weidman
+-  **Book:** The Hacker Playbook 3 — Peter Kim
 
 ---
 
@@ -561,38 +561,38 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > 90%+ of enterprise environments run Active Directory. It's the most common attack surface in real-world pentesting.
 
-- [ ] **Course:** TCM Security — Practical Active Directory
+-  **Course:** TCM Security — Practical Active Directory
     - 🔗 https://academy.tcm-sec.com/p/practical-active-directory
-- [ ] **TryHackMe:** Active Directory rooms
-- [ ] **Lab:** Build your own AD lab (Windows Server VM + Windows 10 VM)
-- [ ] Techniques to master:
-    - [ ] Kerberoasting
-    - [ ] AS-REP Roasting
-    - [ ] Pass the Hash
-    - [ ] Pass the Ticket
-    - [ ] DCSync
-    - [ ] BloodHound enumeration
+-  **TryHackMe:** Active Directory rooms
+-  **Lab:** Build your own AD lab (Windows Server VM + Windows 10 VM)
+-  Techniques to master:
+    -  Kerberoasting
+    -  AS-REP Roasting
+    -  Pass the Hash
+    -  Pass the Ticket
+    -  DCSync
+    -  BloodHound enumeration
 
 ---
 
 #### 3. Advanced Web Pentesting
 
-- [ ] **PortSwigger:** Complete all Expert level labs
-- [ ] **OWASP Juice Shop** — complete ALL challenges
+-  **PortSwigger:** Complete all Expert level labs
+-  **OWASP Juice Shop** — complete ALL challenges
     - 🔗 https://owasp.org/www-project-juice-shop
-- [ ] **DVWA** — complete at all difficulty levels
+- **DVWA** — complete at all difficulty levels
     - 🔗 https://github.com/digininja/DVWA
-- [ ] **HackTheBox:** 10+ web challenges
+-  **HackTheBox:** 10+ web challenges
 
 ---
 
 #### 4. Exploitation
 
-- [ ] **Book:** Hacking: The Art of Exploitation — Jon Erickson
-- [ ] **Metasploit Unleashed** — complete free course
+-  **Book:** Hacking: The Art of Exploitation — Jon Erickson
+-  **Metasploit Unleashed** — complete free course
     - 🔗 https://www.offensive-security.com/metasploit-unleashed
-- [ ] **TryHackMe:** Buffer Overflow Prep room
-- [ ] Write a manual buffer overflow exploit in your own lab
+-  **TryHackMe:** Buffer Overflow Prep room
+-  Write a manual buffer overflow exploit in your own lab
 
 ---
 
@@ -602,11 +602,11 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 **Level 5 — Reverse Engineering and Pwn**
 
-- [ ] Post Exploitation Basics · Dogcat (LFI + Docker escape) · Buffer Overflow Prep · Lian Yu · Insecure Kubernetes
+-  Post Exploitation Basics · Dogcat (LFI + Docker escape) · Buffer Overflow Prep · Lian Yu · Insecure Kubernetes
 
 **Level 6 — Privilege Escalation**
 
-- [ ] Linux PrivEsc Arena · Windows PrivEsc Arena · Linux PrivEsc · Windows PrivEsc
+-  Linux PrivEsc Arena · Windows PrivEsc Arena · Linux PrivEsc · Windows PrivEsc
 
 ---
 
@@ -614,16 +614,16 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Write a full report after EVERY machine you root. This builds your portfolio.
 
-- [ ] Complete all Starting Point machines
-- [ ] Complete 10+ Easy machines
-- [ ] Complete 10+ Medium machines
+-  Complete all Starting Point machines
+-  Complete 10+ Easy machines
+-  Complete 10+ Medium machines
 - 🔗 https://www.hackthebox.com
 
 ---
 
 #### 7. HackViser
 
-- [ ] Complete all available challenges
+-  Complete all available challenges
     - 🔗 https://hackvisiors.com
 
 ---
@@ -632,9 +632,9 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 #### 1. SOC Operations
 
-- [ ] **Platform:** LetsDefend — SOC Analyst Learning Path
+-  **Platform:** LetsDefend — SOC Analyst Learning Path
     - 🔗 https://letsdefend.io
-- [ ] **TryHackMe:** Threat Intelligence 101 · Threat Intelligence Tools · IntroSIEM
+-  **TryHackMe:** Threat Intelligence 101 · Threat Intelligence Tools · IntroSIEM
 
 ---
 
@@ -642,15 +642,15 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 **Level 3 — Beginner Forensics and Cryptography**
 
-- [ ] Martryohka doll · Packets Primer · Wireshark rooms · What Lies Within · Intel101 Challenge
+-  Martryohka doll · Packets Primer · Wireshark rooms · What Lies Within · Intel101 Challenge
 
 **Level 4 — Memory and Disk Forensics**
 
-- [ ] Volatility room · Autopsy room · Redline room · Illumination · Emo
+-  Volatility room · Autopsy room · Redline room · Illumination · Emo
 
 **Level 5 — Malware and Reverse Engineering**
 
-- [ ] Yara room (advanced) · Malware analysis rooms · Reverse engineering rooms
+-  Yara room (advanced) · Malware analysis rooms · Reverse engineering rooms
 
 ---
 
@@ -658,27 +658,27 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Practical Malware Analysis is the bible of the field.
 
-- [ ] **Book:** Practical Malware Analysis — Sikorski & Honig _(read all chapters + complete all labs)_
-- [ ] **Build malware analysis lab:**
-    - [ ] REMnux VM — https://remnux.org
-    - [ ] Cuckoo Sandbox — https://cuckoosandbox.org
-    - [ ] Isolated network (NO internet from malware VM)
-- [ ] **Practice dynamic analysis:**
-    - [ ] any.run — https://any.run
-    - [ ] Hybrid Analysis — https://www.hybrid-analysis.com
-- [ ] Write YARA rules for samples you analyze
+-  **Book:** Practical Malware Analysis — Sikorski & Honig _(read all chapters + complete all labs)_
+-  **Build malware analysis lab:**
+    -  REMnux VM — https://remnux.org
+    -  Cuckoo Sandbox — https://cuckoosandbox.org
+    -  Isolated network (NO internet from malware VM)
+- **Practice dynamic analysis:**
+    -  any.run — https://any.run
+    -  Hybrid Analysis — https://www.hybrid-analysis.com
+- Write YARA rules for samples you analyze
 
 ---
 
 #### 4. Digital Forensics and Incident Response
 
-- [ ] **SANS Incident Handler's Handbook** _(free PDF)_
+-  **SANS Incident Handler's Handbook** _(free PDF)_
     - 🔗 https://www.sans.org/white-papers/33901
-- [ ] **NIST SP 800-61** _(free PDF)_
+-  **NIST SP 800-61** _(free PDF)_
     - 🔗 https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf
-- [ ] **Blue Team Labs Online** — 10+ scenarios
+-  **Blue Team Labs Online** — 10+ scenarios
     - 🔗 https://blueteamlabs.online
-- [ ] Tools: Autopsy · Volatility · FTK Imager · Wireshark
+-  Tools: Autopsy · Volatility · FTK Imager · Wireshark
 
 ---
 
@@ -686,20 +686,20 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > MITRE ATT&CK is the universal language of threat intelligence. Map every attack you learn offensively to its ATT&CK ID — this makes you a far better defender.
 
-- [ ] Study the full framework — https://attack.mitre.org
-- [ ] Map every technique learned (from offensive track) to its ATT&CK ID
-- [ ] Write a detection rule for each mapped technique
-- [ ] **TryHackMe:** Mitre room
+- Study the full framework — https://attack.mitre.org
+-  Map every technique learned (from offensive track) to its ATT&CK ID
+-  Write a detection rule for each mapped technique
+-  **TryHackMe:** Mitre room
 
 ---
 
 #### 6. Build a Home SOC
 
-- [ ] ELK Stack — https://www.elastic.co/elastic-stack
-- [ ] Wazuh — https://wazuh.com
-- [ ] Suricata IDS/IPS — https://suricata.io
-- [ ] TheHive — https://thehive-project.org
-- [ ] Write Sigma detection rules — https://github.com/SigmaHQ/sigma
+-  ELK Stack — https://www.elastic.co/elastic-stack
+-  Wazuh — https://wazuh.com
+-  Suricata IDS/IPS — https://suricata.io
+-  TheHive — https://thehive-project.org
+-  Write Sigma detection rules — https://github.com/SigmaHQ/sigma
 
 ---
 
@@ -707,17 +707,17 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > [!NOTE] Move to Phase 4 only when ALL of these are done:
 
-- [ ] Crafting Interpreters — complete
-- [ ] Designing Data-Intensive Applications — complete
-- [ ] MIT 6.858 — all 5 labs done
-- [ ] HackTheBox — 20+ machines rooted, all with written reports
-- [ ] PortSwigger Expert labs — all done
-- [ ] Active Directory lab attacks working
-- [ ] Practical Malware Analysis — full book finished
-- [ ] Cuckoo Sandbox lab — set up and used on real samples
-- [ ] Blue Team Labs Online — 10+ scenarios completed
-- [ ] MITRE ATT&CK — all learned techniques mapped
-- [ ] 🏅 **Certification target:** CompTIA CySA+
+-  Crafting Interpreters — complete
+-  Designing Data-Intensive Applications — complete
+-  MIT 6.858 — all 5 labs done
+-  HackTheBox — 20+ machines rooted, all with written reports
+-  PortSwigger Expert labs — all done
+-  Active Directory lab attacks working
+-  Practical Malware Analysis — full book finished
+-  Cuckoo Sandbox lab — set up and used on real samples
+-  Blue Team Labs Online — 10+ scenarios completed
+-  MITRE ATT&CK — all learned techniques mapped
+-  🏅 **Certification target:** CompTIA CySA+
 
 ---
 
@@ -733,22 +733,22 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 #### OSSU Advanced Electives
 
-- [ ] **Parallel Programming** — CMU on Coursera
+-  **Parallel Programming** — CMU on Coursera
     - 🔗 https://www.coursera.org/learn/parprog1
-- [ ] **Stanford Compilers** — advanced compilers
+-  **Stanford Compilers** — advanced compilers
     - 🔗 https://www.coursera.org/learn/compilers
-- [ ] **Software Foundations** — formal methods + proof assistants (Coq)
+-  **Software Foundations** — formal methods + proof assistants (Coq)
     - 🔗 https://softwarefoundations.cis.upenn.edu _(free)_
-- [ ] **MIT 6.875** — Cryptography and Cryptanalysis
+- **MIT 6.875** — Cryptography and Cryptanalysis
     - 🔗 https://ocw.mit.edu/courses/6-875-cryptography-and-cryptanalysis-spring-2005
 
 #### Research-Level Learning
 
-- [ ] Read **arXiv CS.CR** — new security papers weekly — https://arxiv.org/list/cs.CR/recent
-- [ ] Read **USENIX Security** proceedings _(free online)_ — https://www.usenix.org/conferences/byname/108
-- [ ] Follow **Project Zero blog** — https://googleprojectzero.blogspot.com
-- [ ] Read **Phrack magazine** — http://phrack.org
-- [ ] Read **IEEE Security and Privacy** journal
+-  Read **arXiv CS.CR** — new security papers weekly — https://arxiv.org/list/cs.CR/recent
+-  Read **USENIX Security** proceedings _(free online)_ — https://www.usenix.org/conferences/byname/108
+-  Follow **Project Zero blog** — https://googleprojectzero.blogspot.com
+-  Read **Phrack magazine** — http://phrack.org
+-  Read **IEEE Security and Privacy** journal
 
 ---
 
@@ -758,19 +758,19 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > OSCP is a 24-hour hands-on exam where you compromise machines in a real lab network. The most respected practical security certification.
 
-- [ ] **Course:** PWK (Penetration Testing with Kali Linux)
+-  **Course:** PWK (Penetration Testing with Kali Linux)
     - 🔗 https://www.offensive-security.com/pwk-oscp
-- [ ] **OSCP Prep:** Complete TJ_Null's HTB machine list before attempting
+-  **OSCP Prep:** Complete TJ_Null's HTB machine list before attempting
     - 🔗 https://docs.google.com/spreadsheets/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8
-- [ ] **HackTheBox:** Move to Hard and Insane machines
+-  **HackTheBox:** Move to Hard and Insane machines
 
 ---
 
 #### 2. Post-OSCP Specialist Certs
 
-- [ ] **OSWE** — Web Application Expert — https://www.offensive-security.com/awae-oswe
-- [ ] **OSED** — Exploit Developer — https://www.offensive-security.com/exp301-osed
-- [ ] **OSEP** — Evasion Techniques — https://www.offensive-security.com/pen300-osep
+-  **OSWE** — Web Application Expert — https://www.offensive-security.com/awae-oswe
+-  **OSED** — Exploit Developer — https://www.offensive-security.com/exp301-osed
+-  **OSEP** — Evasion Techniques — https://www.offensive-security.com/pen300-osep
 
 ---
 
@@ -778,32 +778,32 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > Apply all your offensive skills legally for money. Start with public programs.
 
-- [ ] **Hacker101 CTF** — earn invitations to private programs — https://ctf.hacker101.com
-- [ ] **HackerOne** — public programs — https://hackerone.com
-- [ ] **Bugcrowd** — https://bugcrowd.com
-- [ ] **YesWeHack Dojo** — https://dojo.yeswehack.com
+-  **Hacker101 CTF** — earn invitations to private programs — https://ctf.hacker101.com
+-  **HackerOne** — public programs — https://hackerone.com
+-  **Bugcrowd** — https://bugcrowd.com
+-  **YesWeHack Dojo** — https://dojo.yeswehack.com
 
 ---
 
 #### 4. Advanced Reverse Engineering
 
-- [ ] **Ghidra** — complete the official NSA workshop
+-  **Ghidra** — complete the official NSA workshop
     - 🔗 https://ghidra-sre.org
     - 🔗 https://github.com/NationalSecurityAgency/ghidra/tree/master/GhidraDocs/GhidraClass
-- [ ] **x64dbg** — dynamic analysis — https://x64dbg.com
-- [ ] **Book:** Practical Reverse Engineering — Dang, Gazet, Bachaalany
-- [ ] **Brootware Extremely Hard Rooms:**
-    - [ ] IronCorp · Carpe Diem 1 · Borderlands · Jeff · EnterPrize · Racetrack Bank · Python Playground · Year of the Owl
+-  **x64dbg** — dynamic analysis — https://x64dbg.com
+-  **Book:** Practical Reverse Engineering — Dang, Gazet, Bachaalany
+-  **Brootware Extremely Hard Rooms:**
+    -  IronCorp · Carpe Diem 1 · Borderlands · Jeff · EnterPrize · Racetrack Bank · Python Playground · Year of the Owl
 
 ---
 
 #### 5. Cloud Security
 
-- [ ] **AWS Security Fundamentals** _(free)_ — https://aws.amazon.com/training/course-descriptions/security-fundamentals
-- [ ] **CloudGoat** — intentionally vulnerable AWS — https://github.com/RhinoSecurityLabs/cloudgoat
-- [ ] **ScoutSuite** — https://github.com/nccgroup/ScoutSuite
-- [ ] **Prowler** — https://github.com/toniblyx/prowler
-- [ ] **Pacu** — https://github.com/RhinoSecurityLabs/pacu
+-  **AWS Security Fundamentals** _(free)_ — https://aws.amazon.com/training/course-descriptions/security-fundamentals
+-  **CloudGoat** — intentionally vulnerable AWS — https://github.com/RhinoSecurityLabs/cloudgoat
+-  **ScoutSuite** — https://github.com/nccgroup/ScoutSuite
+-  **Prowler** — https://github.com/toniblyx/prowler
+-  **Pacu** — https://github.com/RhinoSecurityLabs/pacu
 
 ---
 
@@ -811,13 +811,13 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > CTFs are the best way to learn cutting-edge techniques, meet the security community, and build a public portfolio.
 
-- [ ] Register on CTFtime — https://ctftime.org
-- [ ] Participate in at least 3 competitions:
-    - [ ] DEF CON CTF Qualifier
-    - [ ] CSAW CTF — NYU
-    - [ ] PlaidCTF — Carnegie Mellon
-    - [ ] PicoCTF — https://picoctf.org
-    - [ ] Google CTF
+-  Register on CTFtime — https://ctftime.org
+-  Participate in at least 3 competitions:
+    -  DEF CON CTF Qualifier
+    -  CSAW CTF — NYU
+    -  PlaidCTF — Carnegie Mellon
+    -  PicoCTF — https://picoctf.org
+    -  Google CTF
 
 ---
 
@@ -825,12 +825,12 @@ The CS track gives you the **deep foundations** that make you a better security 
 
 > [!NOTE] You have reached expert level when:
 
-- [ ] OSCP — passed
-- [ ] 5+ bug bounty reports accepted on HackerOne
-- [ ] 3+ CTF competitions participated
-- [ ] Built at least one custom tool used in real pentesting
-- [ ] OSSU advanced electives — 3+ completed
-- [ ] Published at least one technical writeup or blog post
+-  OSCP — passed
+-  5+ bug bounty reports accepted on HackerOne
+-  3+ CTF competitions participated
+-  Built at least one custom tool used in real pentesting
+-  OSSU advanced electives — 3+ completed
+-  Published at least one technical writeup or blog post
 
 ---
 
