@@ -14,5 +14,5 @@ If you think a book, course, or platform deserves a slot: open an issue making t
 
 ## What's out of scope
 
-- Restructuring the phase/unit numbering or the CS/Security split percentages — those come from the [dependency graph](README.md#dependency-graph) and reflect the author's actual sequencing, not a negotiable convention.
+- Restructuring the stage numbering or ordering — it comes from the [dependency graph](README.md#dependency-graph) and reflects the author's actual sequencing, not a negotiable convention.
 - Turning this into a general "awesome list" — it's a single person's study plan, not a crowdsourced index.
