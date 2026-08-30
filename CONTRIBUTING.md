@@ -4,9 +4,9 @@ RH1_STUDY is a personal, self-directed curriculum. The source of truth is a priv
 
 ## What's useful to open an issue or PR for
 
-- **Dead or outdated links** in any `curriculum/*.md` file.
-- **Factual errors** in certification logistics (exam codes, prices, pass thresholds, validity periods) — these drift and the tracker's [Caveats](curriculum/tracker.md#caveats) section already flags the ones known to be uncertain.
-- **Broken internal links** (relative links between `curriculum/*.md` files or anchors that no longer match a heading).
+- **Dead or outdated links** anywhere in `README.md`.
+- **Factual errors** in certification logistics (exam codes, prices, pass thresholds, validity periods) — these drift and the [Caveats](README.md#caveats) section already flags the ones known to be uncertain.
+- **Broken internal links** (in-page anchor links that no longer match a heading).
 
 ## What to expect for resource suggestions
 
@@ -14,5 +14,5 @@ If you think a book, course, or platform deserves a slot: open an issue making t
 
 ## What's out of scope
 
-- Restructuring the phase/unit numbering or the CS/Security split percentages — those come from the dependency graph in [curriculum/00-overview.md](curriculum/00-overview.md) and reflect the author's actual sequencing, not a negotiable convention.
+- Restructuring the phase/unit numbering or the CS/Security split percentages — those come from the [dependency graph](README.md#dependency-graph) and reflect the author's actual sequencing, not a negotiable convention.
 - Turning this into a general "awesome list" — it's a single person's study plan, not a crowdsourced index.
